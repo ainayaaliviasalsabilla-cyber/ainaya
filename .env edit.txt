@@ -1,0 +1,2 @@
+url = https://tmschcqsofleedgyphkv.supabase.co
+Publishable key = sb_publishable_xoh3rkrIBqMwGyuGekky4A_X92X3GkI
